@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nspod
+  labels: 
+    app: ni
+spec:
+  containers:
+    - name: ns-container
+      image: nginx
+      ports:
+        - containerPort: 80
